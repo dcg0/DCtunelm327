@@ -5,13 +5,17 @@ updates:
     schedule:
       interval: weekly
     open-pull-requests-limit: 10
-
+    ignore:
+      - dependency-name: "androidx.core:core"
+        versions: [">= 1.20.0"]
   - package-ecosystem: gradle
     directory: "/plugin"
     schedule:
       interval: weekly
     open-pull-requests-limit: 5
-
+    ignore:
+      - dependency-name: "androidx.core:core"
+        versions: [">= 1.20.0"]
   - package-ecosystem: github-actions
     directory: "/"
     schedule:
