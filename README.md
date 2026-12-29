@@ -90,3 +90,4 @@
 ```bash
 chmod +x gradlew
 ./gradlew clean test assembleDebug
+> **Nota:** el `.gitignore` de este repositorio sigue el estándar universal de DC-LAB, adaptado a este proyecto conservando sus reglas específicas.
